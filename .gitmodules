@@ -581,6 +581,10 @@
     path = STEMFIE
     url = https://github.com/bilbaomakers/StemfieWB
     branch = main
+[submodule "STL2CAD"]
+    path = STL2CAD
+    url = https://github.com/JonahAlexanian/stl2cad-freecad
+    branch = main
 [submodule "StructureTools"]
     path = StructureTools
     url = https://github.com/maykowsm/StructureTools
